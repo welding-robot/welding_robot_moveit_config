@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: ur5_rsd415_torch_description
+    relative_path: urdf/welding_robot.urdf.xacro
+  srdf:
+    relative_path: config/weldingrobot.srdf
+  package_settings:
+    author_name: fwg
+    author_email: 15071194757@163.com
+    generated_timestamp: 1796713064
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
