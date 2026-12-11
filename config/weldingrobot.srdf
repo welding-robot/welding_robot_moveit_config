@@ -46,21 +46,21 @@
         <joint name="elbow_joint" value="0.5236"/>
         <joint name="shoulder_lift_joint" value="-1.2217"/>
         <joint name="shoulder_pan_joint" value="0"/>
-        <joint name="wrist_1_joint" value="-0.2648"/>
+        <joint name="wrist_1_joint" value="-0.5236"/>
         <joint name="wrist_2_joint" value="-1.5708"/>
         <joint name="wrist_3_joint" value="0"/>
     </group_state>
     <group_state name="capture_pose4" group="weld_robot">
-        <joint name="elbow_joint" value="1.0471"/>
-        <joint name="shoulder_lift_joint" value="-2.0943"/>
+        <joint name="elbow_joint" value="0.5236"/>
+        <joint name="shoulder_lift_joint" value="-1.5708"/>
         <joint name="shoulder_pan_joint" value="0"/>
         <joint name="wrist_1_joint" value="-0.5235"/>
         <joint name="wrist_2_joint" value="-1.7453"/>
         <joint name="wrist_3_joint" value="0"/>
     </group_state>
     <group_state name="capture_pose5" group="weld_robot">
-        <joint name="elbow_joint" value="1.0471"/>
-        <joint name="shoulder_lift_joint" value="-2.0943"/>
+        <joint name="elbow_joint" value="0.5236"/>
+        <joint name="shoulder_lift_joint" value="-1.5708"/>
         <joint name="shoulder_pan_joint" value="0"/>
         <joint name="wrist_1_joint" value="-0.5235"/>
         <joint name="wrist_2_joint" value="-1.3963"/>
