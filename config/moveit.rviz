@@ -22,10 +22,45 @@ Visualization Manager:
       Planning Scene Topic: monitored_planning_scene
       Robot Description: robot_description
       Scene Geometry:
-        Scene Alpha: 1
+        Show Scene Geometry: false
+        Scene Alpha: 0.35
       Scene Robot:
         Robot Alpha: 0.5
       Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Observed workpiece
+      Enabled: true
+      Value: true
+      Style: Points
+      Size (Pixels): 3
+      Alpha: 0.93
+      Color Transformer: FlatColor
+      Color: 155; 207; 231
+      Position Transformer: XYZ
+      Decay Time: 0
+      Topic:
+        Value: /welding_task_node/workpiece_points
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Observed environment
+      Enabled: true
+      Value: true
+      Style: Points
+      Size (Pixels): 1
+      Alpha: 0.5
+      Color Transformer: FlatColor
+      Color: 92; 117; 138
+      Position Transformer: XYZ
+      Decay Time: 0
+      Topic:
+        Value: /welding_task_node/environment_points
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
   Global Options:
     Fixed Frame: world
   Tools:
